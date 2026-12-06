@@ -1,5 +1,5 @@
 
-# Tcp farming this prevents the msgs to break.
+# Tcp framing this prevents the msgs to break.
 
 def recv_exact(sock,n):
     buf=b""
