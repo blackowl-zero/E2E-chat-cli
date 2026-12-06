@@ -14,7 +14,7 @@ key_make = ChaCha20Poly1305(rand_key)
 
 nonce = os.urandom(12)
 
-msg = "γεια φιλε!".encode()
+msg = "Hi friend!".encode()
 
 """
 encrypt-decrypt
